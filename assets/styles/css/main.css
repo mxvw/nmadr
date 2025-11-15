@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&display=swap");
+.container {
+  width: 1130px;
+  margin: 0 auto;
+  font-family: "Stack Sans Headline", sans-serif;
+}
+
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  outline: none;
+}
+
+input {
+  border: none;
+  outline: none;
+}
+
+textarea {
+  border: none;
+  outline: none;
+}
+
+:root {
+  --color-primary: #447794;
+  --color-secondary: #2D5B75;
+  --color-dark: #123249;
+  --color-extra-dark: #061222;
+  --text-on-primary: #ffffff;
+  --muted: #9fb0c0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+.navbar .nav ul {
+  display: flex;
+  gap: 50px;
+}
+.navbar .nav_link {
+  font-size: 18px;
+  color: var(--color-extra-dark);
+  transition: 0.5s ease;
+}
+.navbar .nav_link:hover {
+  color: var(--color-primary);
+}
+
+.logo a {
+  color: var(--color-extra-dark);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.form_box {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 50px;
+}
+.form_box .form_left h2 {
+  font-size: 56px;
+  width: 500px;
+  color: var(--color-extra-dark);
+}
+.form_box .form_left p {
+  width: 500px;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-dark);
+  line-height: 26px;
+  text-align: justify;
+}
+.form_box .form_left button {
+  width: 200px;
+  height: 50px;
+  background: var(--color-extra-dark);
+  color: var(--text-on-primary);
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 30px;
+  transition: 0.5s ease;
+}
+.form_box .form_left button:hover {
+  background: var(--color-secondary);
+  color: var(--color-extra-dark);
+}
+
+.form_card {
+  width: 400px;
+  height: 700px;
+  background: var(--color-extra-dark);
+  padding: 50px;
+}
+.form_card form {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.form_card form input {
+  line-height: 28px;
+  border: 2px solid transparent;
+  border-bottom-color: var(--muted);
+  padding: 2px 0;
+  outline: none;
+  background-color: transparent;
+  color: var(--text-on-primary);
+  font-weight: 100;
+  font-size: 14px;
+}
+.form_card form input::placeholder {
+  color: var(--muted);
+  transition: opacity 0.2s ease;
+}
+.form_card form input:focus::placeholder {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+.form_card form textarea {
+  max-width: 500px;
+  height: 150px;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid var(--muted);
+  border-radius: 8px;
+  resize: none;
+  transition: 0.3s;
+}
+.form_card form textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 8px var(--color-primary);
+}
+.form_card form label {
+  font-size: 25px;
+  font-weight: 500;
+  color: var(--text-on-primary);
+}
+.form_card form .birthday {
+  width: 200px;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-on-primary);
+  margin-top: -50px;
+}
+.form_card .btn {
+  text-align: center;
+  margin-top: 50px;
+}
+.form_card .btn_save {
+  width: 250px;
+  height: 50px;
+  font-size: 15px;
+  font-weight: 700;
+  background: var(--color-primary);
+  color: var(--color-extra-dark);
+  transition: 0.5s ease;
+}
+.form_card .btn_save:hover {
+  background: var(--color-dark);
+  color: var(--color-primary);
+}/*# sourceMappingURL=main.css.map */
